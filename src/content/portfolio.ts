@@ -57,10 +57,10 @@ export const portfolio = {
   // ---------- Resume ----------
 
   resumeUrl:
-    "https://drive.google.com/file/d/1p_vzB7-tyc2XmzB2G17rZ4HQB2VfT31u/view?usp=sharing",
+    "https://drive.google.com/file/d/1r7vxbH8-UKm2Lt7KF8nf9Z0jDpCmZDaw/view?usp=sharing",
 
   resumeDownloadUrl:
-    "https://drive.google.com/uc?export=download&id=1p_vzB7-tyc2XmzB2G17rZ4HQB2VfT31u",
+    "https://drive.google.com/uc?export=download&id=1r7vxbH8-UKm2Lt7KF8nf9Z0jDpCmZDaw",
 
   // ---------- Contact & Social Links ----------
 
